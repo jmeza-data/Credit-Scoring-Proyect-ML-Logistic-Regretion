@@ -186,17 +186,3 @@ Logistic Regression remains a strong baseline for risk analysis
 If you have any questions or suggestions, feel free to reach out.
 
 ⭐ If you find this project useful, consider giving it a star!
-
-
----
-
-## 🔥 ¿Quieres que lo mejore aún más?
-
-Puedo:
-- Adaptarlo a **inglés + español**
-- Hacer una versión **más técnica (Data Scientist / Risk Analyst)**
-- Ajustarlo para **LinkedIn o portafolio**
-- Personalizarlo con **tu nombre y perfil profesional**
-- Simplificarlo si es para un **proyecto junior**
-
-Dime cómo lo vas a usar y lo dejamos **nivel top GitHub** 🚀
